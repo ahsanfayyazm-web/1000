@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form | Jamia Al-Hikmah</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="navbar-brand">
+                <i class="fas fa-book-open"></i> Jamia <span>Al-Hikmah</span>
+            </a>
+
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="admission.html" style="color: var(--secondary-color);">Admission</a></li>
+                <li><a href="masail.html">Masail</a></li>
+                <li><a href="updates.html">Updates</a></li>
+                <li><a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1>Online Admission Form</h1>
+        <p>Take the first step towards a comprehensive Islamic education.</p>
+    </div>
+
+    <div class="auth-wrapper" style="background: var(--bg-color); min-height: auto;">
+        <div class="auth-card large" style="margin: -100px auto 4rem; box-shadow: var(--shadow-lg);">
+            <div class="auth-header">
+                <h2>Student Admission Application</h2>
+                <p>Please fill out the form carefully.</p>
+            </div>
+
+            <form action="index.html"
+                onsubmit="alert('Application submitted successfully! We will contact you soon.'); return false;">
+                <h3
+                    style="margin: 2rem 0 1rem; color: var(--primary-color); border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">
+                    Personal Information</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" class="form-control" required>
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Residential Address</label>
+                    <input type="text" id="address" class="form-control" required>
+                </div>
+
+                <h3
+                    style="margin: 2rem 0 1rem; color: var(--primary-color); border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">
+                    Academic Information</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="course">Course Applying For</label>
+                        <select id="course" class="form-control" required>
+                            <option value="">Select Course</option>
+                            <option value="hifz">Hifz & Tajweed</option>
+                            <option value="dars-nizami-1">Dars-e-Nizami (Year 1)</option>
+                            <option value="aalima">Aalima Course</option>
+                            <option value="short-course">Short Islamic Studies</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="prev-edu">Previous Education</label>
+                        <input type="text" id="prev-edu" class="form-control"
+                            placeholder="e.g. High School / Middle School" required>
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-top: 2rem;">
+                    <button type="submit" class="btn btn-primary btn-full"
+                        style="font-size: 1.1rem; padding: 1rem;">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom" style="margin-top: 0; padding-top: 0; border: none;">
+            <p>&copy; 2026 Jamia Al-Hikmah. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
